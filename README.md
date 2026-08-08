@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21852044.svg)](https://doi.org/10.5281/zenodo.21852044)
 # B2B Quote Approval Workflow Template — Excel Template
 
 Document how commercial exceptions become controlled B2B quote decisions before the workflow is automated.
