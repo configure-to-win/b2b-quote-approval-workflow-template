@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this workbook, please cite it using these metadata."
+title: "B2B Quote Approval Workflow Template"
+authors:
+  - name: "Configure to WIN"
+version: 1.0.0
+date-released: "2026-08-08"
+license: CC-BY-4.0
+repository-code: "https://github.com/configure-to-win/b2b-quote-approval-workflow-template"
+url: "https://configure.win/resources/quote-approval-workflow-template"
