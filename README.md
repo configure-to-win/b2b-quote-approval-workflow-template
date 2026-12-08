@@ -1,16 +1,16 @@
-# B2B Quote Approval Workflow Template — Excel Template
+# B2B Quote Approval Workflow Template — Excel
 
-Document how commercial exceptions become controlled B2B quote decisions before the workflow is automated.
+Define when a B2B quote needs internal review, who should make the decision and what should happen when the quote changes.
 
-This workbook accompanies the [B2B Quote Approval Workflow Template by Configure to WIN](https://configure.win/resources/quote-approval-workflow-template), where you can plan the same workflow scope online and use the Excel workbook to define approval rules, groups, routing, reapproval, SLA, escalation and workflow test scenarios.
+Use the online planner to scope your workflow. In Excel, document approval rules, reviewer groups, sequential or parallel routing, reapproval conditions, service levels, escalation and test scenarios.
 
 ## Get the tool
 
-- [Download the latest Excel release](../../releases/latest)
-- [Open the Excel workbook](template/b2b-quote-approval-workflow-template.xlsx)
-- [Use the online workflow planner](https://configure.win/resources/quote-approval-workflow-template)
-- [Read the quote approval workflow guide](https://configure.win/resources/quote-approval-workflow)
-- [Read the implementation methodology](docs/methodology.md)
+- [Download the B2B quote approval workflow template for Excel](https://github.com/configure-to-win/b2b-quote-approval-workflow-template/releases/latest)
+- [Preview the Excel workflow template on GitHub](template/b2b-quote-approval-workflow-template.xlsx)
+- [Use the online B2B Quote Approval Workflow Planner](https://configure.win/resources/quote-approval-workflow-template)
+- [Read the B2B quote approval workflow design guide](https://configure.win/resources/quote-approval-workflow)
+- [Read the workflow design and testing methodology](docs/methodology.md)
 
 ## What this workbook documents
 
@@ -392,6 +392,16 @@ The values, groups, paths and decisions are illustrative only. They are not cust
 
 See [Worked example](docs/worked-example.md).
 
+## From approval matrix to configurable quote rules
+
+In the worked example, a quote line below its floor price needs Pricing review, while non-standard payment terms raise a separate approval question. The workbook captures those decisions, the responsible groups and the expected test results.
+
+In Configure to WIN, commercial teams can use their own calculation models and quote data to configure the rules behind internal quote approval:
+
+- **Calculate the commercial outcome.** Build [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) for measures such as expected margin or floor-price deviation.
+- **See which conditions match.** Use [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to identify affected quote lines and inspect the outcome of each matched rule.
+- **Route exceptions for review.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to define which exceptions require manual review and which approval groups should decide.
+
 ## Recommended operating sequence
 
 For consistent workflow design:
@@ -433,6 +443,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-Configure to WIN develops tools and software for B2B quote control, pricing governance, commercial calculation and approval management.
+[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Learn more at [Configure to WIN](https://configure.win/).
+Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
