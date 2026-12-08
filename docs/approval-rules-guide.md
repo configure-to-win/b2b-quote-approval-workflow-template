@@ -1,4 +1,4 @@
-[Back to README](../README.md) · [Open the Excel workbook](../template/b2b-quote-approval-workflow-template.xlsx) · [Use the online template](https://configure.win/resources/quote-approval-workflow-template)
+[Back to README](../README.md) · [Open the Excel workbook](../template/b2b-quote-approval-workflow-template.xlsx) · [Use the online B2B Quote Approval Workflow Planner](https://configure.win/resources/quote-approval-workflow-template)
 
 # Approval rules guide
 
