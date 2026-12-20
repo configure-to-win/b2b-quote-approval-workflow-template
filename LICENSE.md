@@ -30,7 +30,7 @@ License and indicate whether changes were made.
 The following attribution is preferred:
 
 > B2B Quote Approval Workflow Template by Configure to WIN  
-> https://configure.win/resources/quote-approval-workflow-template
+> https://configuretowin.com/resources/quote-approval-workflow-template
 > Licensed under CC BY 4.0.
 
 This preferred format is provided for convenience. Attribution may be provided
