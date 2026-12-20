@@ -261,4 +261,4 @@ Open a GitHub issue for questions about workbook behaviour, terminology or contr
 
 The official online resource is:
 
-https://configure.win/resources/quote-approval-workflow-template
+https://configuretowin.com/resources/quote-approval-workflow-template
