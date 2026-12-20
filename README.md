@@ -8,8 +8,8 @@ Use the online planner to scope your workflow. In Excel, document approval rules
 
 - [Download the B2B quote approval workflow template for Excel](https://github.com/configure-to-win/b2b-quote-approval-workflow-template/releases/latest)
 - [Preview the Excel workflow template on GitHub](template/b2b-quote-approval-workflow-template.xlsx)
-- [Use the online B2B Quote Approval Workflow Planner](https://configure.win/resources/quote-approval-workflow-template)
-- [Read the B2B quote approval workflow design guide](https://configure.win/resources/quote-approval-workflow)
+- [Use the online B2B Quote Approval Workflow Planner](https://configuretowin.com/resources/quote-approval-workflow-template)
+- [Read the B2B quote approval workflow design guide](https://configuretowin.com/resources/quote-approval-workflow)
 - [Read the workflow design and testing methodology](docs/methodology.md)
 
 ## What this workbook documents
@@ -398,9 +398,9 @@ In the worked example, a quote line below its floor price needs Pricing review, 
 
 In Configure to WIN, commercial teams can use their own calculation models and quote data to configure the rules behind internal quote approval:
 
-- **Calculate the commercial outcome.** Build [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) for measures such as expected margin or floor-price deviation.
-- **See which conditions match.** Use [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to identify affected quote lines and inspect the outcome of each matched rule.
-- **Route exceptions for review.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to define which exceptions require manual review and which approval groups should decide.
+- **Calculate the commercial outcome.** Build [custom pricing calculations](https://configuretowin.com/custom-cpq-pricing-calculations) for measures such as expected margin or floor-price deviation.
+- **See which conditions match.** Use [configurable quote validation rules](https://configuretowin.com/configurable-cpq-quote-validation-rules) to identify affected quote lines and inspect the outcome of each matched rule.
+- **Route exceptions for review.** Use [configurable quote approval rules](https://configuretowin.com/configurable-cpq-quote-approval-rules) to define which exceptions require manual review and which approval groups should decide.
 
 ## Recommended operating sequence
 
@@ -443,6 +443,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+[Configure to WIN](https://configuretowin.com/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
+Explore [configurable CPQ for complex B2B pricing](https://configuretowin.com/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
